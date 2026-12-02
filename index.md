@@ -17,8 +17,6 @@ DEVELOPMENT
 * [User Guide]({{ site.js }}user-guide/index.html)
   * [Get Started]({{ site.js }}user-guide/index.html)
   * [Explore Features]({{ site.js }}user-guide/explore-features/index.html)
-  * [Check Use Cases]({{ site.js }}user-guide/use-cases/index.html)
-  * [Optimize Performance]({{ site.js }}user-guide/optimize-performance.html)
 * [Samples and Demos]({{ site.js }}samples-demos/index.html)
 * [API Reference]({{ site.js_api }}index.html)
 
@@ -28,4 +26,4 @@ USEFUL RESOURCES
 
 * [Release Notes]({{ site.js_release_notes }}index.html)
 * [Upgrade Instructions]({{ site.js }}upgrade-guide/index.html)
-* [FAQ]({{ site.js }}faq/index.html)
+* [FAQ](https://www.dynamsoft.com/faq/barcode-reader/web/index.html)
