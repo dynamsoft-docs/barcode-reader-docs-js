@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: v11.6.5000 User Guide - Use Dynamsoft Barcode Reader JavaScript Edition In Framework
+title: v11.6.6000 User Guide - Use Dynamsoft Barcode Reader JavaScript Edition In Framework
 description: This is the user guide to integrate Dynamsoft Barcode Reader JavaScript SDK in framework.
 keywords: user guide, javascript, js, barcodes, camera, images, framework, react, angular, vue
 breadcrumbText: User Guide
@@ -24,7 +24,7 @@ Assuming you have an existing project using a framework, you should have a `pack
 2. Install DBR-JS SDK with the following command:
 
     ```sh
-    npm install dynamsoft-barcode-reader-bundle@11.6.5000 -E
+    npm install dynamsoft-barcode-reader-bundle@11.6.6000 -E
     ```
 
 3. Confirm the installation by checking the `package.json`. You should see:
@@ -34,12 +34,12 @@ Assuming you have an existing project using a framework, you should have a `pack
       ...
       "dependencies": {
         ...
-        "dynamsoft-barcode-reader-bundle": "11.6.5000"
+        "dynamsoft-barcode-reader-bundle": "11.6.6000"
       }
     }
     ```
 
-Notice that there is no `^` before `11.6.5000`. No `^` indicates an exact version, ensuring stability and avoiding automatic upgrades even without `package-lock.json`.
+Notice that there is no `^` before `11.6.6000`. No `^` indicates an exact version, ensuring stability and avoiding automatic upgrades even without `package-lock.json`.
 
 While we keep the SDK's external interface relatively stable, the SDK's internal communication often changes with each new version. These changes can potentially lead to compatibility issues with `engineResourcePaths` settings. To prevent any unexpected difficulties and surprises, it's essential to use the exact version of the SDK.
 
@@ -48,9 +48,7 @@ While we keep the SDK's external interface relatively stable, the SDK's internal
 Next, we'll create a Configuration file for the common settings related to DBR-JS. If you use TypeScript, we can name the file `dynamsoft.config.ts`. This file is not a component, so you can place it under the `lib` directory or the root directory of `src`.
 
 ```ts
-import { CoreModule } from "dynamsoft-core";
-import { LicenseManager } from "dynamsoft-license";
-import "dynamsoft-barcode-reader";
+import { CoreModule, LicenseManager } from "dynamsoft-barcode-reader-bundle";
 
 // Configures the root path where the .wasm files and other necessary resources for modules are located.
 CoreModule.engineResourcePaths.rootDirectory = "https://cdn.jsdelivr.net/npm/";
@@ -100,7 +98,7 @@ A component's lifecycle includes creation and destruction, making it difficult t
 
 ```ts
 import "../../dynamsoft.config";
-import { CaptureVisionRouter } from "dynamsoft-capture-vision-router";
+import { CaptureVisionRouter } from "dynamsoft-barcode-reader-bundle";
 
 let cvRouter;
 
@@ -143,7 +141,6 @@ async beforeUnmount(){
 In some cases, you might need to read a barcode from an uploaded file. Here's how to handle that in your component.
 
 ```tsx
-import { EnumCapturedResultItemType } from "dynamsoft-core";
 
 async function captureImage(e: Event){
   // Some frameworks will wrap the event. Refer to DBRJS samples of each frameworks for details
@@ -151,11 +148,14 @@ async function captureImage(e: Event){
   e.target.value = ''; // reset input
 
   let result = await cvRouter.capture(file, "ReadBarcodes_SpeedFirst");
-  for (let item of result.items) {
-    // check if captured result item is a barcode
-    if(item.type !== EnumCapturedResultItemType.CRIT_BARCODE) { 
-      continue; // Skip processing if the result is not a barcode
-    } 
+  const barcodeResultItems = result.decodedBarcodesResult?.barcodeResultItems;
+
+  if (!barcodeResultItems) {
+    console.log("No barcode found");
+    return;
+  }
+
+  for (let item of barcodeResultItems) {
     console.log(item.text); // output the decoded barcode text
   }
 }
@@ -220,7 +220,7 @@ By adding a check for `isDestroyed` after each `await`, we can ensure that the c
 
 ```tsx
 import "../../dynamsoft.config";
-import { CaptureVisionRouter } from "dynamsoft-capture-vision-router";
+import { CaptureVisionRouter } from "dynamsoft-barcode-reader-bundle";
 
 let cvRouter;
 let pCvRouter; // promise of cvRouter
@@ -238,11 +238,14 @@ async captureImage(e: Event){
   let result = await cvRouter.capture(file, "ReadBarcodes_SpeedFirst");
   if(isDestroyed){ return; }
 
-  for (let item of result.items) {
-    // check if captured result item is a barcode
-    if(item.type !== EnumCapturedResultItemType.CRIT_BARCODE) { 
-      continue; // Skip processing if the result is not a barcode
-    } 
+  const barcodeResultItems = result.decodedBarcodesResult?.barcodeResultItems;
+
+  if (!barcodeResultItems) {
+    console.log("No barcode found");
+    return;
+  }
+
+  for (let item of barcodeResultItems) {
     console.log(item.text); // output the decoded barcode text
   }
 }
@@ -279,7 +282,7 @@ The [`CameraEnhancer`](https://www.dynamsoft.com/camera-enhancer/docs/web/progra
 
 ```ts
 import "../dynamsoft.config";
-import { CameraEnhancer, CameraView } from "dynamsoft-camera-enhancer";
+import { CameraEnhancer, CameraView } from "dynamsoft-barcode-reader-bundle";
 
 let cameraEnhancer;
 let pCameraEnhancer; // promise of cameraEnhancer
@@ -314,9 +317,7 @@ To complete the code, we'll include the [`CaptureVisionRouter`](https://www.dyna
 
 ```ts
 import "../dynamsoft.config";
-import { CameraEnhancer, CameraView } from "dynamsoft-camera-enhancer";
-import { CaptureVisionRouter } from "dynamsoft-capture-vision-router";
-import { MultiFrameResultCrossFilter } from "dynamsoft-utility";
+import { CameraEnhancer, CameraView, CaptureVisionRouter, MultiFrameResultCrossFilter } from "dynamsoft-barcode-reader-bundle";
 
 let cameraEnhancer;
 let pCameraEnhancer; // promise of cameraEnhancer

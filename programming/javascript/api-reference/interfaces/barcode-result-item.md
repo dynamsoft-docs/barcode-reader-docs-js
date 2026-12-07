@@ -24,6 +24,7 @@ interface BarcodeResultItem extends Core.CapturedResultItem {
     details: BarcodeDetails;
     isDPM: boolean;
     isMirrored: boolean;
+    isInverted: boolean;
     eciSegments: Array<ECISegment>;
 }
 ```
@@ -41,6 +42,7 @@ interface BarcodeResultItem extends Core.CapturedResultItem {
 | [details](#details)           | *BarcodeDetails*        |
 | [isDPM](#isdpm)               | *boolean*               |
 | [isMirrored](#ismirrored)     | *boolean*               |
+| [isInverted](#isinverted)     | *boolean*               |
 | [eciSegments](#ecisegments)   | *Array\<ECISegment>*    | -->
 
 ## format
@@ -138,6 +140,18 @@ Whether the barcode is mirrored or reversed from its normal orientation.
 ```typescript
 isMirrored: boolean;
 ```
+
+## isInverted
+
+Indicates whether the barcode image is inverted (light bars on a dark background).
+
+```typescript
+isInverted: boolean;
+```
+
+**Remarks**
+
+Added in CaptureVisionBundle version 3.6.6000 & BarcodeReaderBundle version 11.6.6000.
 
 ## eciSegments
 
