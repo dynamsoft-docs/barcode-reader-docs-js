@@ -77,10 +77,10 @@ In order for these settings to take effect, `dynamsoft.config.ts` must be import
 > In addition to referencing [host-the-sdk-yourself](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/index.html#host-the-sdk-yourself), you also need to configure `engineResourcePaths`.
 > 
 > ```javascript
-> // The self host path before `dynamsoft-barcode-reader-bundle@11.6.6000`.
-> // You can compare it with the CDN path:
-> //   Full CDN path is `https://cdn.jsdelivr.net/npm/dynamsoft-barcode-reader-bundle@11.6.6000/dist/dbr.bundle.js`.
-> //   But we just need to set `https://cdn.jsdelivr.net/npm/` before.
+> // Self-hosted resource path for `dynamsoft-barcode-reader-bundle@11.6.6000`.
+> // Compare with the CDN path:
+> //   Full CDN path: `https://cdn.jsdelivr.net/npm/dynamsoft-barcode-reader-bundle@11.6.6000/dist/dbr.bundle.js`
+> //   Here you only need to specify the prefix `https://cdn.jsdelivr.net/npm/`.
 > CoreModule.engineResourcePaths.rootDirectory = 'self/path/to/';
 > ```
 
