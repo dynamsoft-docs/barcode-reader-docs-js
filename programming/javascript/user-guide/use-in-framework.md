@@ -72,14 +72,16 @@ CoreModule.loadWasm();
 
 In order for these settings to take effect, `dynamsoft.config.ts` must be imported before using the barcode reader. One approach is to import this file at the entry point of the application, such as in `main.ts` or the root component. If you import `dynamsoft.config.ts` within a specific subcomponent, you can achieve lazy loading, which can save bandwidth by only loading the barcode feature when needed.
 
-> **For Offline Usage**
+> **For Self Host**
 >
 > In addition to referencing [host-the-sdk-yourself](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/index.html#host-the-sdk-yourself), you also need to configure `engineResourcePaths`.
 > 
 > ```javascript
-> // The path before `dynamsoft-barcode-reader-bundle@11.6.6000`.
-> // You can compare it with the CDN version.
-> CoreModule.engineResourcePaths.rootDirectory = 'local/path/to/';
+> // The self host path before `dynamsoft-barcode-reader-bundle@11.6.6000`.
+> // You can compare it with the CDN path:
+> //   Full CDN path is `https://cdn.jsdelivr.net/npm/dynamsoft-barcode-reader-bundle@11.6.6000/dist/dbr.bundle.js`.
+> //   But we just need to set `https://cdn.jsdelivr.net/npm/` before.
+> CoreModule.engineResourcePaths.rootDirectory = 'self/path/to/';
 > ```
 
 Next, we will demonstrate how to introduce `dynamsoft.config.ts` into a specific component. Don't skip the [Component for Reading Image](#component-for-reading-image) section even if you only need video barcode decoding.
