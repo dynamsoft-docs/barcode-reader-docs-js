@@ -72,23 +72,17 @@ CoreModule.loadWasm();
 
 In order for these settings to take effect, `dynamsoft.config.ts` must be imported before using the barcode reader. One approach is to import this file at the entry point of the application, such as in `main.ts` or the root component. If you import `dynamsoft.config.ts` within a specific subcomponent, you can achieve lazy loading, which can save bandwidth by only loading the barcode feature when needed.
 
-### Offline usage
-
-In some cases, you may need to use DBR-JS in an offline environment. You can download the [DBR-JS zip](https://www.dynamsoft.com/barcode-reader/downloads/1000003-confirmation/#js) package through the link, which contains all the necessary offline resources in the `./dist` directory.
-
-**Step 1:** Copy the `./dist` folder to your project.
-
-**Step 2:** In `dynamsoft.config.ts`, define the `engineResourcePaths`:
-
-```javascript
-// Configures the root path where the .wasm files and other necessary resources for modules are located. Feel free to change it to your own location of these files
-CoreModule.engineResourcePaths.rootDirectory = '../assets/dist';
-```
-
-> Note:
+> **For Self Host**
+>
+> In addition to referencing [host-the-sdk-yourself](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/index.html#host-the-sdk-yourself), you also need to configure `engineResourcePaths`.
 > 
-> We recommend not renaming any module files within the `./dist` directory, as this may cause the rootDirectory configuration to not work properly. You can copy “dynamsoft-barcode-reader-bundle” package elsewhere and add `@<version>`. The `<version>` can be obtained from package.json
-> In our case the packages are used only as static resources, we recommend moving the `./dist` to a dedicated folder for static resources in your project to facilitate self-hosting.
+> ```javascript
+> // Self-hosted resource path for `dynamsoft-barcode-reader-bundle@11.6.6000`.
+> // Compare with the CDN path:
+> //   Full CDN path: `https://cdn.jsdelivr.net/npm/dynamsoft-barcode-reader-bundle@11.6.6000/dist/dbr.bundle.js`
+> //   Here you only need to specify the prefix `https://cdn.jsdelivr.net/npm/`.
+> CoreModule.engineResourcePaths.rootDirectory = 'self/path/to/';
+> ```
 
 Next, we will demonstrate how to introduce `dynamsoft.config.ts` into a specific component. Don't skip the [Component for Reading Image](#component-for-reading-image) section even if you only need video barcode decoding.
 
