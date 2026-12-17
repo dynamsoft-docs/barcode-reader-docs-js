@@ -74,7 +74,7 @@ In order for these settings to take effect, `dynamsoft.config.ts` must be import
 
 > **For Self Host**
 >
-> In addition to referencing [host-the-sdk-yourself](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/index.html#host-the-sdk-yourself), you also need to configure `engineResourcePaths`.
+> In addition to referencing [host-the-sdk-yourself](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/index.html#step-1-include-the-sdk), you also need to configure `engineResourcePaths`.
 > 
 > ```javascript
 > // Self-hosted resource path for `dynamsoft-barcode-reader-bundle@11.6.6000`.

@@ -272,6 +272,10 @@ Dynamsoft.Core.CoreModule.engineResourcePaths.rootDirectory = "https://cdn.jsdel
 ```
 This code uses the jsDelivr CDN as an example, feel free to change it to your own location.
 
+> **Note:** If you load the SDK with a `<script src="...">` tag, `engineResourcePaths` uses the script's URL to automatically locate the engine files. 
+>
+> When you set `engineResourcePaths.rootDirectory`, the SDK uses its built-in path rules to construct any resource paths you leave unset. An explicitly configured resource path takes precedence and is used as specified. To build a custom path relative to the configured root directory, prefix it with `@engineRootDirectory`, for example `@engineRootDirectory/my-resources/`.
+
 ## Using the SDK
 
 ### Step 1: Preload the module
