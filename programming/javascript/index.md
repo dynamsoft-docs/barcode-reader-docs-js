@@ -109,7 +109,7 @@ new Dynamsoft.BarcodeScanner().launch().then(result => alert(result.barcodeResul
 - **Get started** → [Foundational API Guide](user-guide/index.html) — full walkthrough from setup to first scan
 - **Use in a framework** → [React / Vue / Angular integration](user-guide/use-in-framework.html)
 - **Explore samples** → [Official samples and demos](samples-demos/)
-- **Upgrading?** → [Migration guide from v10 to v11](migrate-from-10x/index.html)
+- **Upgrading?** → [Migration guide from v10 to v11](migrate-from-10x/index.html) or [Migration guide from v9 to v11](migrate-from-9x/index.html)
 
 **Reference:**
 
