@@ -25,5 +25,6 @@ USEFUL RESOURCES
 <hr>
 
 * [Release Notes]({{ site.js_release_notes }}index.html)
-* [Upgrade Instructions]({{ site.js }}migrate-from-10x/index.html)
+* [Upgrade Instructions from v10]({{ site.js }}migrate-from-10x/index.html)
+* [Upgrade Instructions from v9]({{ site.js }}migrate-from-9x/index.html)
 * [FAQ](https://www.dynamsoft.com/faq/barcode-reader/web/index.html)
