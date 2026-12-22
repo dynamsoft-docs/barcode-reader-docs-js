@@ -68,7 +68,7 @@ To explore the full set of available samples, open the `samples/index.html` file
 >[!NOTE]
 > The included samples load from a CDN by default. To use the local `dist/` folder instead, a web server is required (the browser blocks local file fetches over `file:///`):
 > - **Standalone & scenario samples**: Switch to the commented-out `<script>` tag that points to the local `dist/` folder. No other changes are needed — the SDK infers resource paths from the script tag location.
-> - **Framework samples**: These use npm imports and explicitly set `engineResourcePaths` to a CDN URL. Update `engineResourcePaths.rootDirectory` to point to the local `dist/` folder.
+> - **Framework samples**: These use npm imports and explicitly set `engineResourcePaths` to a CDN URL. Replace that setting with `engineResourcePaths.dbrBundle`, set to the local `dist/` folder.
 
 Here are a couple of easy ways to start a local web server:
 
