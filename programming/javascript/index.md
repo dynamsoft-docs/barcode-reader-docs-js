@@ -35,7 +35,7 @@ Dynamsoft Barcode Reader JavaScript Edition (DBR-JS) enables high-performance ba
 npm install dynamsoft-barcode-reader-bundle@11.6.6000
 ```
 
-**Browser support:** Chrome 78+, Firefox 68+, Safari 14+, Edge 79+ (desktop and mobile). See [full system requirements](https://www.dynamsoft.com/faq/barcode-reader/web/capabilities/system-requirement.html).
+**Browser support:** Chrome 78+, Firefox 68+, Safari 14.5+, Edge 79+ (desktop and mobile). See [full system requirements](https://www.dynamsoft.com/faq/barcode-reader/web/capabilities/system-requirement.html).
 
 **License:** A built-in 24-hour trial license is used if no license is configured. For extended evaluation, [request a 30-day trial license](https://www.dynamsoft.com/customer/license/trialLicense?product=dbr&package=js). For production use, [contact sales](https://www.dynamsoft.com/company/contact/).
 

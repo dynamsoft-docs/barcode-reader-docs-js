@@ -145,7 +145,7 @@ noTitleIndex: true
 * [ImageSourceErrorListener]({{ site.dcvb_js_api }}core/basic-structures/image-source-error-listener.html)
 * [ImageTag]({{ site.dcvb_js_api }}core/basic-structures/image-tag.html)
 * [OriginalImageResultItem]({{ site.dcvb_js_api }}core/basic-structures/original-image-result-item.html)
-* [TextZone]({{ site.dcvb_js_api }}core/intermediate-results/text-zone.html)
+* [TextZone]({{ site.dcvb_js_api }}core/basic-structures/text-zone.html)
 * [Warning]({{ site.dcvb_js_api }}core/basic-structures/warning.html)
 * [BinaryImageUnit]({{ site.dcvb_js_api }}core/intermediate-results/binary-image-unit.html)
 * [ColourImageUnit]({{ site.dcvb_js_api }}core/intermediate-results/colour-image-unit.html)

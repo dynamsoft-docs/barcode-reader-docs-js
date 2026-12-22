@@ -46,8 +46,8 @@ This class defines common functionality in the `BarcodeReader` module. At presen
 
 ## Enums
 
-* [EnumBarcodeFormat]({{ site.dcvb_enums }}barcode-reader/barcode-format.html?lang=js)
-* [EnumDeblurMode]({{ site.dcvb_enums }}barcode-reader/deblur-mode.html?lang=js)
+* [EnumBarcodeFormat]({{ site.js_api }}enum-barcode-format.html?lang=js)
+* [EnumDeblurMode]({{ site.js_api }}enum-deblur-mode.html?lang=js)
 * [EnumExtendedBarcodeResultType](enum-extended-barcode-result-type.html)
-* [EnumLocalizationMode]({{ site.dcvb_enums }}barcode-reader/localization-mode.html?lang=js)
-* [EnumQRCodeErrorCorrectionLevel]({{ site.dcvb_enums }}barcode-reader/qr-code-error-correction-level.html?lang=js)
+* [EnumLocalizationMode]({{ site.js_api }}enum-localization-mode.html?lang=js)
+* [EnumQRCodeErrorCorrectionLevel]({{ site.js_api }}enum-qr-code-error-correction-level.html?lang=js)
