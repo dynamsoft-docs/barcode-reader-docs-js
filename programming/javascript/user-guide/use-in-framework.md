@@ -62,7 +62,7 @@ LicenseManager.initLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9");
 /**
  * You can visit https://www.dynamsoft.com/customer/license/trialLicense?utm_source=github&product=dbr&package=js to get your own trial license good for 30 days.
  * Note that if you downloaded this sample from Dynamsoft while logged in, the above license key may already be your own 30-day trial license.
- * For more information, see https://www.dynamsoft.com/barcode-reader/programming/javascript/user-guide/?ver=10.5.30&utm_source=github#specify-the-license or contact support@dynamsoft.com.
+ * For more information, see https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/?ver=11.6.60&utm_source=github#1-specify-the-license or contact support@dynamsoft.com.
  * LICENSE ALERT - THE END
  */
 
@@ -144,8 +144,9 @@ In some cases, you might need to read a barcode from an uploaded file. Here's ho
 
 async function captureImage(e: Event){
   // Some frameworks will wrap the event. Refer to DBRJS samples of each framework for details
-  let file = e.target.files[0];
-  e.target.value = ''; // reset input
+  const input = e.target as HTMLInputElement;
+  let file = input.files![0];
+  input.value = ''; // reset input
 
   let result = await cvRouter.capture(file, "ReadBarcodes_SpeedFirst");
   const barcodeResultItems = result.decodedBarcodesResult?.barcodeResultItems;
@@ -228,8 +229,9 @@ let isDestroyed = false;
 
 async captureImage(e: Event){
   // Some frameworks will wrap the event. Refer to DBRJS samples of each framework for details
-  let file = e.target.files[0];
-  e.target.value = ''; // reset input
+  const input = e.target as HTMLInputElement;
+  let file = input.files![0];
+  input.value = ''; // reset input
 
   // ensure cvRouter is created only once
   cvRouter = await (pCvRouter = pCvRouter || CaptureVisionRouter.createInstance());

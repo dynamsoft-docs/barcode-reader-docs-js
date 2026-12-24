@@ -229,7 +229,7 @@ You can typically include the SDK like this:
 
 * Certain legacy web application servers may lack support for the `application/wasm` MIME type for .wasm files. To address this, you have two options:
   1. Upgrade your web application server to one that supports the `application/wasm` MIME type.
-  2. Manually define the MIME type on your server. You can refer to the guides for [apache](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Apache_Configuration_htaccess#media_types_and_character_encodings) / [IIS](https://docs.microsoft.com/en-us/iis/configuration/system.webserver/staticcontent/mimemap) / [nginx](https://www.nginx.com/resources/wiki/start/topics/examples/full/#mime-types).
+  2. Manually define the MIME type on your server. You can refer to the guides for [apache](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Apache_Configuration_htaccess#media_types_and_character_encodings) / [IIS](https://docs.microsoft.com/en-us/iis/configuration/system.webserver/staticcontent/mimemap) / [nginx](https://nginx.org/en/docs/http/ngx_http_core_module.html#types).
 
 * To work properly, the SDK requires a few engine files, which are relatively large and may take quite a few seconds to download. We recommend that you set a longer cache time for these engine files, to maximize the performance of your web application.
 
@@ -594,6 +594,7 @@ Under certain circumstances, this duration can be extended with the method `setD
 
 ```js
 let filter = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
+filter.enableResultDeduplication("barcode", true);
 filter.setDuplicateForgetTime("barcode", 5000); // Extend the duration to 5 seconds.
 await cvRouter.addResultFilter(filter);
 ```
@@ -628,7 +629,7 @@ await cvRouter.addResultReceiver(resultReceiver);
 // Create a CameraView instance with default settings
 let cameraView = await Dynamsoft.DCE.CameraView.createInstance();
 // Create a CameraView instance with a specified XML file path, typically a local or remote URL
-let cameraView1 = await Dynamsoft.DCE.CameraView.createInstance('@engineResourcePath/dce.ui.v5.xml');
+let cameraView1 = await Dynamsoft.DCE.CameraView.createInstance('@engineResourcePath/ui/dce.ui.v5.xml');
 // Create a CameraView instance within a specified DOM element
 let cameraView2 = await Dynamsoft.DCE.CameraView.createInstance(document.getElementById('my-ui'));
 // Create a CameraView instance using a custom UI file path
