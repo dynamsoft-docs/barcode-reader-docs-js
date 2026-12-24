@@ -83,6 +83,12 @@ In order for these settings to take effect, `dynamsoft.config.ts` must be import
 > //   Here you only need to specify the prefix `https://cdn.jsdelivr.net/npm/`.
 > CoreModule.engineResourcePaths.rootDirectory = 'self/path/to/';
 > ```
+>
+> The SDK appends `dynamsoft-barcode-reader-bundle@11.6.6000/dist/` to `rootDirectory`. If you copied the contents of `dist/` into a folder with another path, set `dbrBundle` to that folder instead:
+>
+> ```javascript
+> CoreModule.engineResourcePaths.dbrBundle = 'self/path/to/dist/';
+> ```
 
 Next, we will demonstrate how to introduce `dynamsoft.config.ts` into a specific component. Don't skip the [Component for Reading Image](#component-for-reading-image) section even if you only need video barcode decoding.
 

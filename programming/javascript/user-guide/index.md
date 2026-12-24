@@ -274,12 +274,16 @@ This code uses the jsDelivr CDN as an example, feel free to change it to your ow
 
 The SDK appends `dynamsoft-barcode-reader-bundle@<version>/dist/` to `rootDirectory`. Thus `rootDirectory` must name the folder above that path, as the jsDelivr address does. If you copied the contents of `dist/` into one folder, a `rootDirectory` that points at that folder gives 404 errors. In that case, set `dbrBundle` to the folder:
 
-```js
+```ts
 // In an ES Module
 CoreModule.engineResourcePaths.dbrBundle = "/path/to/dist/";
 ```
+```js
+// Using the global namespace
+Dynamsoft.Core.CoreModule.engineResourcePaths.dbrBundle = "/path/to/dist/";
+```
 
-If you import the SDK as an ES module, set one of these two paths. The SDK cannot infer the location without a script tag.
+If you import the SDK as an ES module, set one of these two paths before you call `loadWasm()` or create an instance. Without a script tag, the SDK cannot infer the location. It then looks for `dynamsoft-barcode-reader-bundle@<version>/dist/` two folders above the folder of the page.
 
 > **Note:** If you load the SDK with a `<script src="...">` tag, `engineResourcePaths` uses the script's URL to automatically locate the engine files. 
 >
@@ -691,7 +695,7 @@ Apart from the browsers, the operating systems may impose some limitations of th
 
 ### How to Upgrade
 
-If you want to upgrade the SDK from an old version to a newer one, please see [how to upgrade](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/migrate-from-10x/index.html).
+If you want to upgrade the SDK from an old version to a newer one, please see how to upgrade [from v10](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/migrate-from-10x/index.html) or [from v9](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/migrate-from-9x/index.html).
 
 ### Release Notes
 
