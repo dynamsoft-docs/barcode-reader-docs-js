@@ -81,6 +81,17 @@ Stores the raw binary data of the barcode as an array of numbers.
 bytes: Array<number>;
 ```
 
+**Code snippet**
+
+```javascript
+// Decode the bytes as UTF-8 text.
+const text = new TextDecoder("utf-8").decode(new Uint8Array(barcodeResultItem.bytes));
+```
+
+**Remarks**
+
+At run time, the value is an array of numbers, although the type declarations of the npm package give the type `Uint8Array`. Methods that need binary data, such as `TextDecoder.decode()`, throw a `TypeError` if you pass the array directly. Convert it first with `new Uint8Array(barcodeResultItem.bytes)`.
+
 ## location
 
 The location of the barcode in the form of a quadrilateral (a set of coordinates defining the four corners of the detected barcode). It describes where the barcode was found within an image.
