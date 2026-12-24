@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: interface BarcodeResultItem - Dynamsoft Core Module JS Edition API Reference
+title: interface BarcodeResultItem - Dynamsoft Barcode Reader Module JS Edition API Reference
 description: This page shows the JS edition of the interface BarcodeResultItem in Dynamsoft DBR Module.
 keywords: barcode result, item, JS
 needAutoGenerateSidebar: true

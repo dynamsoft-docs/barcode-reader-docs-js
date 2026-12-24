@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: interface ComplementedBarcodeImageUnit - Dynamsoft Core Module JS Edition API Reference
-description: This page shows the JS edition of the interface ComplementedBarcodeImageUnit in Dynamsoft Core Module.
+title: interface ComplementedBarcodeImageUnit - Dynamsoft Barcode Reader Module JS Edition API Reference
+description: This page shows the JS edition of the interface ComplementedBarcodeImageUnit in Dynamsoft Barcode Reader Module.
 keywords: complemented, Image unit, JS
 needAutoGenerateSidebar: true
 noTitleIndex: true

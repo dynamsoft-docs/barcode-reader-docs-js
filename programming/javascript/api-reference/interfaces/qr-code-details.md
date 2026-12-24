@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: interface QR CodeDetails - Dynamsoft Core Module JS Edition API Reference
-description: This page shows the JS edition of the interface QR CodeDetails in Dynamsoft DBR Module.
+title: interface QRCodeDetails - Dynamsoft Barcode Reader Module JS Edition API Reference
+description: This page shows the JS edition of the interface QRCodeDetails in Dynamsoft DBR Module.
 keywords: QR Code details, JS
 needAutoGenerateSidebar: true
 noTitleIndex: true

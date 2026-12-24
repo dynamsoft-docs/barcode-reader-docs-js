@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: interface SimplifiedBarcodeReaderSettings - Dynamsoft Core Module JS Edition API Reference
+title: interface SimplifiedBarcodeReaderSettings - Dynamsoft Barcode Reader Module JS Edition API Reference
 description: This page shows the JS edition of the interface SimplifiedBarcodeReaderSettings in Dynamsoft DBR Module.
 keywords: simplified setting, JS
 needAutoGenerateSidebar: true

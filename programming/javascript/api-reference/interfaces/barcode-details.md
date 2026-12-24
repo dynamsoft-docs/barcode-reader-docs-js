@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: interface BarcodeDetails - Dynamsoft Core Module JS Edition API Reference
+title: interface BarcodeDetails - Dynamsoft Barcode Reader Module JS Edition API Reference
 description: This page shows the JS edition of the interface BarcodeDetails in Dynamsoft DBR Module.
 keywords: barcode details, JS
 needAutoGenerateSidebar: true
