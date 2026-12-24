@@ -44,7 +44,7 @@ Several properties have been renamed or had their default values changed. Please
 | `removePoweredByMessage` *(deprecated)* | `false`     | —           | Replaced by `showPoweredByDynamsoft`                           |
 | `showPoweredByDynamsoft`                | `false`     | `true`      | Controls whether the "Powered by Dynamsoft" label is displayed |
 | `showCloseButton`                       | `false`     | `true`      | Controls whether the close button is shown in the scannerView  |
-| `showResultView`                        | `false`     | `true`      | Controls whether the result view is shown                      |
+| `showResultView`                        | `false`     | `true`      | Controls whether the result view is shown in `multi_unique` mode |
 
 > [!NOTE]
 > If your project depends on the previous default behavior, you must explicitly set these properties to maintain compatibility.
@@ -97,7 +97,7 @@ CodeParserModule.loadSpec("AAMVA_DL_ID");
 // v11 - handle errors
 const errorInfo = await CodeParserModule.loadSpec("AAMVA_DL_ID");
 if (errorInfo.errorCode !== 0) {
-  console.error("Spec load failed:", errorInfo.errorMessage);
+  console.error("Spec load failed:", errorInfo.errorString);
 }
 ```
 
@@ -105,7 +105,7 @@ if (errorInfo.errorCode !== 0) {
 
 Starting from v11.4.2000, Code parser specification files have been consolidated into `.data` files, one per code type, for improved security and simplified distribution. This affects both the resource files themselves and the string passed to `loadSpec()`.
 
-**`loadSpec()` argument update**: Sub-type strings are now merged into their parent type name. Old strings remain supported via a JavaScript-layer mapping, but updating to the new names is recommended:
+**`loadSpec()` argument update**: Sub-type strings are now merged into their parent type name. The old `MRTD_*` strings remain supported via a JavaScript-layer mapping, but updating to the new names is recommended. Replace `AAMVA_DL_ID_WITH_MAG_STRIPE` with `AAMVA_DL_ID`:
 
 | v10 `loadSpec()` call | v11 `loadSpec()` call |
 | --- | --- |
