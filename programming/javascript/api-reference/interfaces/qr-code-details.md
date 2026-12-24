@@ -74,7 +74,7 @@ version: number;
 
 ## model
 
-Number of models of the QR Code.
+The model number of the QR Code.
 
 ```typescript
 model: number;

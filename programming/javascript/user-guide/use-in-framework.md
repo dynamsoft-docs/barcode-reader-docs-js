@@ -262,7 +262,7 @@ async beforeUnmount(){
 <input type="file" onChange={captureImage}>
 ```
 
-> If you find it difficult to think about these, don't worry, just go to [DBRJS samples for framework](https://github.com/Dynamsoft/barcode-reader-javascript-samples/tree/main/frameworks), copy these components into your project.
+> If you find it difficult to think about these, don't worry, just go to [DBRJS samples for frameworks](https://github.com/Dynamsoft/barcode-reader-javascript-samples/tree/main/frameworks) and copy these components into your project.
 
 ## Component for Decoding Video
 
@@ -384,10 +384,10 @@ async beforeUnmount(){
 
 ### Final Notes
 
-Decoding video is slightly more complex than reading image, but by following the steps above, you can manage resources effectively and ensure your component runs smoothly.
+Decoding video is slightly more complex than reading an image, but by following the steps above, you can manage resources effectively and ensure your component runs smoothly.
 
 Again, if you don't want to go into detail, please refer to the [DBRJS sample](https://github.com/Dynamsoft/barcode-reader-javascript-samples/tree/main) directly.
 
-Note that since we have taken over native rendering, avoid changing the UI through the framework within decoding video component; instead, make changes in its parent component.
+Note that since we have taken over native rendering, avoid changing the UI through the framework within the video decoding component; instead, make changes in its parent component.
 
 Once this component is rendered, decoding will start. You can control when decoding occurs by not rendering this component until needed.

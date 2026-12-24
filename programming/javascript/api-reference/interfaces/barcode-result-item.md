@@ -9,7 +9,7 @@ noTitleIndex: true
 
 # BarcodeResultItem
 
-Interface BarcodeResultItem extends CapturedResultItem, represents a barcode result item decoded by barcode reader engine.
+Interface BarcodeResultItem extends CapturedResultItem, represents a barcode result item decoded by the barcode reader engine.
 
 ```typescript
 interface BarcodeResultItem extends Core.CapturedResultItem {

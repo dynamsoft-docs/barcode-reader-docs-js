@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: DeblurMode - Dynamsoft Barcode Reader Enumerations
-description: The enumeration DeblurMode of Dynamsoft Barcode Reader describes deblur modes that implemented on the localized barcodes.
+description: The enumeration DeblurMode of Dynamsoft Barcode Reader describes deblur modes that are implemented on the localized barcodes.
 keywords: Deblur mode
 needGenerateH3Content: true
 needAutoGenerateSidebar: true

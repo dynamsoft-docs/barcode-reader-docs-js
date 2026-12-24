@@ -33,7 +33,7 @@ To use version 11, include the following script in your HTML:
 <script src="https://cdn.jsdelivr.net/npm/dynamsoft-barcode-reader-bundle@11.6.3200/dist/dbr.bundle.js"></script>
 ```
 
-## APIs changes introduced in v11
+## API changes introduced in v11
 
 ### BarcodeScanner API Changes
 

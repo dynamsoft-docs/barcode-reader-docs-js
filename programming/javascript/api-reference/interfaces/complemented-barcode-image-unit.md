@@ -9,7 +9,7 @@ noTitleIndex: true
 
 # ComplementedBarcodeImageUnit
 
-A unit of data that contains complemented barcode image. It extends the `IntermediateResultUnit` interface.
+A unit of data that contains a complemented barcode image. It extends the `IntermediateResultUnit` interface.
 
 ```typescript
 interface ComplementedBarcodeImageUnit extends Core.IntermediateResultUnit {

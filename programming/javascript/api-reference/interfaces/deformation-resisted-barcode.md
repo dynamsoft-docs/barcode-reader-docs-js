@@ -21,7 +21,7 @@ interface DeformationResistedBarcode {
 
 ## format
 
-Possible formats of the localized barcode.
+The format of the deformation-resisted barcode.
 
 ```typescript
 format: EnumBarcodeFormat;

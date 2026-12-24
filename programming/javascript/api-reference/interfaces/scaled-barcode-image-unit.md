@@ -9,7 +9,7 @@ noTitleIndex: true
 
 # ScaledBarcodeImageUnit
 
-A unit of data that contains scaled barcode image. It extends the `IntermediateResultUnit` interface.
+A unit of data that contains a scaled barcode image. It extends the `IntermediateResultUnit` interface.
 
 ```typescript
 interface ScaledBarcodeImageUnit extends Core.IntermediateResultUnit {

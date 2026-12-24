@@ -10,7 +10,7 @@ Welcome! This package contains all resource files related to **Dynamsoft Barcode
 
 When deploying your application / website for production, make sure to serve it via a secure HTTPS connection. This is required for two reasons:
 
-- Access to the camera video stream is only granted in a security context. Most browsers impose this restriction.
+- Access to the camera video stream is only granted in a secure context. Most browsers impose this restriction.
 - Dynamsoft License requires a secure context to work.
 
 > Some browsers like Chrome may grant access for `http://127.0.0.1` and `http://localhost` or even for pages opened directly from the local disk (`file:///...`). This can be helpful for temporary development and testing.

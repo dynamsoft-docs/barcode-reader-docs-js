@@ -24,7 +24,7 @@ schema: schemas/dynamsoft-facilitates-mit-research-schema.json
 ![downloads](https://img.shields.io/npm/dm/dynamsoft-javascript-barcode.svg)
 ![jsdelivr](https://img.shields.io/jsdelivr/npm/hm/dynamsoft-javascript-barcode.svg) -->
 
-In this guide, you will learn step by step on how to integrate the DBR-JS SDK into your website.
+In this guide, you will learn step by step how to integrate the DBR-JS SDK into your website.
 
 ## Hello World - Simplest Implementation
 
@@ -107,7 +107,7 @@ The complete code of the "Hello World" example is shown below
 
 - `Dynamsoft.License.LicenseManager.initLicense()`: This method initializes the license for using the SDK in the application. Note that the string "**DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9**" used in this example points to an online license that requires a network connection to work. Read more on [Specify the license](#1-specify-the-license).
 
-- `Dynamsoft.Core.CoreModule.loadWasm()`: This is an optional code. Used to load wasm resources in advance, reducing latency between video playing and barcode decoding.
+- `Dynamsoft.Core.CoreModule.loadWasm()`: This is optional code that loads wasm resources in advance, reducing latency between video playing and barcode decoding.
 
 - `Dynamsoft.CVR.CaptureVisionRouter.createInstance()`: This method creates a `CaptureVisionRouter` object `cvRouter` which controls the entire process in three steps:
   - **Retrieve Images from the Image Source**
@@ -216,7 +216,7 @@ Besides using the public CDN, you can also download the SDK and host its files o
   The resources are located at the path `node_modules/<pkg>`, without `@<version>`. You must copy "dynamsoft-xxx" packages elsewhere and add `@<version>`. The `<version>` can be obtained from `package.json` of each package. Another thing to do is to [specify the engineResourcePaths](#2-optional-specify-the-location-of-the-engine-files) so that the SDK can correctly locate the resources.
   > Since "node_modules" is reserved for Node.js dependencies, and in our case the package is used only as static resources, we recommend either renaming the "node_modules" folder or moving the "dynamsoft-" packages to a dedicated folder for static resources in your project to facilitate self-hosting.
 
-You can typically include SDK like this:
+You can typically include the SDK like this:
 
 ```html
 <script src="path/to/dynamsoft-barcode-reader-bundle@11.6.6000/dist/dbr.bundle.js"></script>
@@ -384,7 +384,7 @@ await cvRouter.addResultReceiver({ onDecodedBarcodesReceived: (result) => {
 
 Check out [CapturedResultReceiver](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/capture-vision-router/captured-result-receiver.html) for more information.
 
-### Step 5: Start process video frames
+### Step 5: Start processing video frames
 
 With the setup now complete, we can proceed to process the images in two straightforward steps:
 
@@ -661,7 +661,7 @@ DBR requires the following features to work:
 
   When deploying your application / website for production, make sure to serve it via a secure HTTPS connection. This is required for two reasons
   
-  - Access to the camera video stream is only granted in a security context. Most browsers impose this restriction.
+  - Access to the camera video stream is only granted in a secure context. Most browsers impose this restriction.
   > Some browsers like Chrome may grant access for `http://127.0.0.1` and `http://localhost` or even for pages opened directly from the local disk (`file:///...`). This can be helpful for temporary development and testing.
   
   - Dynamsoft License requires a secure context to work.
@@ -699,7 +699,7 @@ If you want to upgrade the SDK from an old version to a newer one, please see ho
 
 ### Release Notes
 
-Learn about what are included in each release at [https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/release-notes/index.html](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/release-notes/index.html).
+Learn about what is included in each release at [https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/release-notes/index.html](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/release-notes/index.html).
 
 ## Next Steps
 

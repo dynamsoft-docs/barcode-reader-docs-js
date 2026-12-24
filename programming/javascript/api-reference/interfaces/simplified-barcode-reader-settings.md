@@ -41,7 +41,7 @@ interface SimplifiedBarcodeReaderSettings {
 
 ## barcodeFormatIds
 
-A combined value of enumeration BarcodeFormat to specify the targeting barcode formats.
+A combined value of enumeration BarcodeFormat to specify the targeted barcode formats.
 
 ```typescript
 barcodeFormatIds: EnumBarcodeFormat;
@@ -62,9 +62,9 @@ expectedBarcodesCount: number;
 **Remarks**
 
 * Set `expectedBarcodesCount` to 0 if the barcode count is unknown. The library will try to find at least 1 barcode.
-* Set `expectedBarcodesCount` to 1 to reach the highest speed for processing single barcode.
+* Set `expectedBarcodesCount` to 1 to reach the highest speed for processing a single barcode.
 * Set `expectedBarcodesCount` to "n" if there will be "n" barcodes to process from an image.
-* Set `expectedBarcodesCount` to the highest expected value if there exists multiple barcodes but the exact count is not confirmed.
+* Set `expectedBarcodesCount` to the highest expected value if there exist multiple barcodes but the exact count is not confirmed.
 
 ## grayscaleTransformationModes
 
