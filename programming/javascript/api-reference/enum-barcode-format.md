@@ -19,12 +19,12 @@ codeAutoHeight: true
    >
 >
 ```javascript
-enum EnumBarcodeFormat: {
+enum EnumBarcodeFormat {
    /**All supported formats in BarcodeFormat.*/
    BF_ALL = 0xFFFFFFFEFFFFFFFF,
    /**The default barcode format settings. It's a combined value of BF_ONED, BF_GS1_DATABAR, BF_PDF417, BF_QR_CODE, BF_DATAMATRIX, BF_AZTEC, BF_MAXICODE, BF_MICRO_QR, BF_MICRO_PDF417, BF_GS1_COMPOSITE*/
    BF_DEFAULT = 0xFE3BFFFF,
-   /**Combined value of BF_CODABAR, BF_CODE_128, BF_CODE_39, BF_CODE_39_EXTENDED, BF_CODE_93, BF_EAN_13, BF_EAN_8, INDUSTRIAL_25, BF_ITF, BF_UPC_A, BF_UPC_E, BF_MSI_CODE, BF_CODE_11;*/
+   /**Combined value of BF_CODABAR, BF_CODE_128, BF_CODE_39, BF_CODE_39_EXTENDED, BF_CODE_93, BF_EAN_13, BF_EAN_8, BF_INDUSTRIAL_25, BF_ITF, BF_UPC_A, BF_UPC_E, BF_MSI_CODE, BF_CODE_11;*/
    BF_ONED = 0x003007FF,
    /**Combined value of BF_GS1_DATABAR_OMNIDIRECTIONAL, BF_GS1_DATABAR_TRUNCATED, BF_GS1_DATABAR_STACKED, BF_GS1_DATABAR_STACKED_OMNIDIRECTIONAL, BF_GS1_DATABAR_EXPANDED, BF_GS1_DATABAR_EXPANDED_STACKED, BF_GS1_DATABAR_LIMITED*/
    BF_GS1_DATABAR = 0x0003F800,
@@ -62,7 +62,7 @@ enum EnumBarcodeFormat: {
    BF_GS1_DATABAR_STACKED_OMNIDIRECTIONAL = 0x4000,
    /**GS1 Databar Expanded*/
    BF_GS1_DATABAR_EXPANDED = 0x8000,
-   /**GS1 Databar Expaned Stacked*/
+   /**GS1 Databar Expanded Stacked*/
    BF_GS1_DATABAR_EXPANDED_STACKED = 0x10000,
    /**GS1 Databar Limited*/
    BF_GS1_DATABAR_LIMITED = 0x20000,
@@ -90,9 +90,9 @@ enum EnumBarcodeFormat: {
    BF_MSI_CODE = 0x100000,
    /**Code 11*/
    BF_CODE_11 = 0x200000,
-   /**Decode barcode with 2 digital addons.*/
+   /**Decode barcode with 2-digit add-ons.*/
    BF_TWO_DIGIT_ADD_ON = 0x400000,
-   /**Decode barcode with 5 digital addons.*/
+   /**Decode barcode with 5-digit add-ons.*/
    BF_FIVE_DIGIT_ADD_ON = 0x800000,
    /**Matrix 25*/
    BF_MATRIX_25 = 0x1000000000,
@@ -116,12 +116,12 @@ enum EnumBarcodeFormat: {
    BF_KIX = 0x200000000000000,
    /**DotCode.*/
    BF_DOTCODE = 0x200000000,
-   /**_PHARMACODE_ONE_TRACK.*/
+   /**PHARMACODE_ONE_TRACK.*/
    BF_PHARMACODE_ONE_TRACK = 0x400000000,
    /**PHARMACODE_TWO_TRACK.*/
    BF_PHARMACODE_TWO_TRACK = 0x800000000,
    /**PHARMACODE.*/
-   BF_PHARMACODE = 0xC00000000
+   BF_PHARMACODE = 0xC00000000,
    /**No barcode format in BarcodeFormat.*/
    BF_NULL = 0x00,
 }

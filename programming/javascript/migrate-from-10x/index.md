@@ -30,7 +30,7 @@ redirect_from:
 To use version 11, include the following script in your HTML:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/dynamsoft-barcode-reader-bundle@11.6.3200/dist/dbr.bundle.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dynamsoft-barcode-reader-bundle@11.6.6000/dist/dbr.bundle.js"></script>
 ```
 
 ## API changes introduced in v11
@@ -125,7 +125,7 @@ Dynamsoft.DCP.CodeParserModule.loadSpec("MRTD_TD2_ID");
 Dynamsoft.DCP.CodeParserModule.loadSpec("MRTD");
 ```
 
-**Self-hosted resource files**: If you host these files yourself, replace the old `.data` & `_Map.text` files with the new `.data` equivalents.
+**Self-hosted resource files**: If you host these files yourself, replace the old `.data` & `_Map.txt` files with the new `.data` equivalents.
 
 ### Upgrade your template
 

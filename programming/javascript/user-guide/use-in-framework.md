@@ -143,7 +143,7 @@ In some cases, you might need to read a barcode from an uploaded file. Here's ho
 ```tsx
 
 async function captureImage(e: Event){
-  // Some frameworks will wrap the event. Refer to DBRJS samples of each frameworks for details
+  // Some frameworks will wrap the event. Refer to DBRJS samples of each framework for details
   let file = e.target.files[0];
   e.target.value = ''; // reset input
 
@@ -161,7 +161,7 @@ async function captureImage(e: Event){
 }
 
 // usage example in a tsx/jsx component
-<input type="file" onChange={captureImage}>
+<input type="file" onChange={captureImage} />
 ```
 
 ### Lazy Loading `cvRouter`
@@ -227,7 +227,7 @@ let pCvRouter; // promise of cvRouter
 let isDestroyed = false;
 
 async captureImage(e: Event){
-  // Some frameworks will wrap the event. Refer to DBRJS samples of each frameworks for details
+  // Some frameworks will wrap the event. Refer to DBRJS samples of each framework for details
   let file = e.target.files[0];
   e.target.value = ''; // reset input
 
@@ -259,7 +259,7 @@ async beforeUnmount(){
 }
 
 // usage example in a tsx/jsx component
-<input type="file" onChange={captureImage}>
+<input type="file" onChange={captureImage} />
 ```
 
 > If you find it difficult to think about these, don't worry, just go to [DBRJS samples for frameworks](https://github.com/Dynamsoft/barcode-reader-javascript-samples/tree/main/frameworks) and copy these components into your project.
@@ -271,7 +271,7 @@ async beforeUnmount(){
 To render video within a component and handle its lifecycle properly, we can use framework methods (such as `#` or `ref` or `bind:this`) to get the component's `HTMLDivElement`. This is where the video will be rendered.
 
 ```tsx
-let cameraviewContainer;
+let cameraViewContainer;
 
 <div ref={cameraViewContainer}></div>
 ```
@@ -293,7 +293,7 @@ async mount(){
   const cameraView = await CameraView.createInstance();
   if(isDestroyed){ return; } // Check if component is destroyed after every async
 
-  cameraEnhancer = await (pCameraEnhancer || CameraEnhancer.createInstance(cameraView));
+  cameraEnhancer = await (pCameraEnhancer = pCameraEnhancer || CameraEnhancer.createInstance(cameraView));
   if(isDestroyed){ return; }
 
   // Get default UI and append it to DOM.
@@ -330,14 +330,14 @@ async mount(){
   const cameraView = await CameraView.createInstance();
   if(isDestroyed){ return; } // Check if component is destroyed after every async
   
-  cameraEnhancer = await (pCameraEnhancer || CameraEnhancer.createInstance(cameraView));
+  cameraEnhancer = await (pCameraEnhancer = pCameraEnhancer || CameraEnhancer.createInstance(cameraView));
   if(isDestroyed){ return; }
 
   // Get default UI and append it to DOM.
   cameraViewContainer.append(cameraView.getUIElement());
 
   // Create a `CaptureVisionRouter` instance and set `CameraEnhancer` instance as its image source.
-  cvRouter = await (pCvRouter || CaptureVisionRouter.createInstance());
+  cvRouter = await (pCvRouter = pCvRouter || CaptureVisionRouter.createInstance());
   if(isDestroyed){ return; }
 
   cvRouter.setInput(cameraEnhancer);

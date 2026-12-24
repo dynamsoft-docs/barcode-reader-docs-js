@@ -124,7 +124,7 @@ The complete code of the "Hello World" example is shown below
   - **Dispatch Results to Listening Objects**
     - The processing results are returned through the [CapturedResultReceiver](https://www.dynamsoft.com/capture-vision/docs/core/architecture/output.html?lang=js#captured-result-receiver) interface. The `CapturedResultReceiver` object is registered to `cvRouter` via the method `addResultReceiver()`. For more information, please check out [Register a result receiver](#step-4-register-a-result-receiver).
       ```js
-      cvRouter.addResultReceiver({/*The-CapturedResultReceiver-Object"*/});
+      cvRouter.addResultReceiver({/*The-CapturedResultReceiver-Object*/});
       ```
     - Also note that reading from video is extremely fast and there could be many duplicate results. We can use a [filter](#3-important-filter-the-results) with result deduplication enabled to filter out the duplicate results. The object is registered to `cvRouter` via the method `addResultFilter()`.
       ```js
@@ -554,7 +554,7 @@ The preset templates have many more settings that can be customized to suit your
 Upon completing the template editing, you can invoke the `initSettings` method and provide it with the template path as an argument.
 
 ```javascript
-await cvRouter.initSettings("PATH-TO-THE-FILE"); // E.g. "https://your-website/ReadSingleBarcode.json")
+await cvRouter.initSettings("PATH-TO-THE-FILE"); // E.g. "https://your-website/ReadSingleBarcode.json"
 await cvRouter.startCapturing("ReadSingleBarcode"); // Make sure the name matches one of the CaptureVisionTemplates in the template JSON file.
 ```
 
