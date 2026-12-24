@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: interface PDF417Details - Dynamsoft Core Module JS Edition API Reference
+title: interface PDF417Details - Dynamsoft Barcode Reader Module JS Edition API Reference
 description: This page shows the JS edition of the interface PDF417Details in Dynamsoft DBR Module.
 keywords: PDF417 details, JS
 needAutoGenerateSidebar: true

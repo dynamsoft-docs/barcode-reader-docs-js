@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: interface ExtendedBarcodeResult - Dynamsoft Core Module JS Edition API Reference
-description: This page shows the JS edition of the interface ExtendedBarcodeResult in Dynamsoft Core Module.
+title: interface ExtendedBarcodeResult - Dynamsoft Barcode Reader Module JS Edition API Reference
+description: This page shows the JS edition of the interface ExtendedBarcodeResult in Dynamsoft Barcode Reader Module.
 keywords: extended barcode, JS
 needAutoGenerateSidebar: true
 noTitleIndex: true

@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: interface DecodedBarcodeElement - Dynamsoft Core Module JS Edition API Reference
-description: This page shows the JS edition of the interface DecodedBarcodeElement in Dynamsoft Core Module.
+title: interface DecodedBarcodeElement - Dynamsoft Barcode Reader Module JS Edition API Reference
+description: This page shows the JS edition of the interface DecodedBarcodeElement in Dynamsoft Barcode Reader Module.
 keywords: decoded barcode, JS
 needAutoGenerateSidebar: true
 noTitleIndex: true
@@ -161,7 +161,7 @@ extendedBarcodeResults: Array<ExtendedBarcodeResult>
 
 **See also**
 
-* [ExtendedBarcodeResults]({{ site.js_api }}interfaces/extended-barcode-result.html)
+* [ExtendedBarcodeResult]({{ site.js_api }}interfaces/extended-barcode-result.html)
 
 ## eciSegments
 

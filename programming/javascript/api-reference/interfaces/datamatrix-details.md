@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: interface DataMatrixDetails - Dynamsoft Core Module JS Edition API Reference
+title: interface DataMatrixDetails - Dynamsoft Barcode Reader Module JS Edition API Reference
 description: This page shows the JS edition of the interface DataMatrixDetails in Dynamsoft DBR Module.
 keywords: DataMatrix details, JS
 needAutoGenerateSidebar: true

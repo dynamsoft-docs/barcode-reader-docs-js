@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: interface DecodedBarcodesUnit - Dynamsoft Core Module JS Edition API Reference
-description: This page shows the JS edition of the interface DecodedBarcodesUnit in Dynamsoft Core Module.
+title: interface DecodedBarcodesUnit - Dynamsoft Barcode Reader Module JS Edition API Reference
+description: This page shows the JS edition of the interface DecodedBarcodesUnit in Dynamsoft Barcode Reader Module.
 keywords: decoded barcodes, Image unit, JS
 needAutoGenerateSidebar: true
 noTitleIndex: true

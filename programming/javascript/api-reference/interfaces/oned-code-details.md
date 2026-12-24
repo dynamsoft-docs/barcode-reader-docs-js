@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: interface OneDCodeDetails - Dynamsoft Core Module JS Edition API Reference
+title: interface OneDCodeDetails - Dynamsoft Barcode Reader Module JS Edition API Reference
 description: This page shows the JS edition of the interface OneDCodeDetails in Dynamsoft DBR Module.
 keywords: oneD details, JS
 needAutoGenerateSidebar: true

@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: interface LocalizedBarcodeElement - Dynamsoft Core Module JS Edition API Reference
-description: This page shows the JS edition of the interface LocalizedBarcodeElement in Dynamsoft Core Module.
+title: interface LocalizedBarcodeElement - Dynamsoft Barcode Reader Module JS Edition API Reference
+description: This page shows the JS edition of the interface LocalizedBarcodeElement in Dynamsoft Barcode Reader Module.
 keywords: localized barcode, JS
 needAutoGenerateSidebar: true
 noTitleIndex: true

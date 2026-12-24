@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: interface AztecDetails - Dynamsoft Core Module JS Edition API Reference
+title: interface AztecDetails - Dynamsoft Barcode Reader Module JS Edition API Reference
 description: This page shows the JS edition of the interface AztecDetails in Dynamsoft DBR Module.
 keywords: Aztec details, JS
 needAutoGenerateSidebar: true
