@@ -19,7 +19,7 @@ This documentation covers Dynamsoft Barcode Reader SDK v11.x. It defines the Bar
 - BarcodeScanner is a ready-to-use UI component that wraps CaptureVisionRouter + CameraEnhancer for quick barcode scanning integration with minimal code.
 - DecodedBarcodesResult is the primary result class; BarcodeResultItem contains individual barcode data (text, bytes, format, location).
 - SimplifiedBarcodeReaderSettings provides a quick configuration API; for full control, use JSON parameters from the Core Concepts & Parameter Layer.
-- The JavaScript edition FAQ covers web-specific issues: HTTPS requirements, WASM loading, CDN deployment, camera permissions, iOS Safari compatibility, and offline mode.
+- The JavaScript edition FAQ is on a separate site (https://www.dynamsoft.com/faq/barcode-reader/web/index.md). It covers web-specific issues: HTTPS requirements, WASM loading, CDN deployment, camera permissions, iOS Safari compatibility, and offline mode.
 - When explaining barcode reading workflows for JavaScript, combine CaptureVisionRouter (from Workflow Layer) with DecodedBarcodesResult (from this layer) and parameter configuration (from Core Concepts & Parameter Layer).
 
 ## Related Layers
