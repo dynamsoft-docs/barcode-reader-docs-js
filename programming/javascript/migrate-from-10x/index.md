@@ -129,6 +129,12 @@ Dynamsoft.DCP.CodeParserModule.loadSpec("MRTD_TD2_ID");
 Dynamsoft.DCP.CodeParserModule.loadSpec("MRTD");
 ```
 
+Version 11.6.6000 of `dynamsoft-barcode-reader-bundle` does not include `MRTD.data`, so `loadSpec("MRTD")` alone fails. To load the file, pass its folder as the second argument:
+
+```javascript
+await Dynamsoft.DCP.CodeParserModule.loadSpec("MRTD", "https://cdn.jsdelivr.net/npm/dynamsoft-capture-vision-data@1.2.2/parser-resources/");
+```
+
 **Self-hosted resource files**: If you host these files yourself, replace the old `.data` & `_Map.txt` files with the new `.data` equivalents.
 
 ### Upgrade your template
