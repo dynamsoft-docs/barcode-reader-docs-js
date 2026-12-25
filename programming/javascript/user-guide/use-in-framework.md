@@ -115,6 +115,8 @@ beforeUnmount(){
 }
 ```
 
+Declare `cvRouter` and the other variables of the following examples inside the component, so that each component instance has its own set. A variable at module level keeps its value after the component is destroyed. For example, `isDestroyed` then stays `true`, and the next instance of the component stops early. A React function component creates its plain variables again on each render, so use `useRef` or declare the variables inside `useEffect`, as the [React sample](https://github.com/Dynamsoft/barcode-reader-javascript-samples/tree/main/frameworks/react) does.
+
 In scenarios where users may click the button quickly, the component might be destroyed before `cvRouter` is fully created. To handle this situation, we'll need to implement some techniques to ensure proper resource management.
 
 Here's an improved version of the code to address this issue:
