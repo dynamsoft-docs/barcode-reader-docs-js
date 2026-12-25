@@ -99,7 +99,7 @@ The package includes three main sample directories:
 
 - **`basics/`** - Simple standalone examples to get started quickly, including `hello-world.html` (scan multiple barcodes from a live camera), `scan-a-single-barcode.html`, and `read-an-image.html` (decode barcodes from an image file).
 
-- **`frameworks/`** - Framework-specific examples showing how to integrate the Dynamsoft Barcode Reader into common web and hybrid frameworks. Included frameworks: Angular, Blazor, Capacitor, Electron, ES6, Native TypeScript, Next.js, Nuxt, PWA, React, RequireJS, Svelte, Vue, and WebView.
+- **`frameworks/`** - Framework-specific examples showing how to integrate the Dynamsoft Barcode Reader into common web and hybrid frameworks. Included frameworks: Angular, Blazor, Capacitor, Electron, ES6, Native TypeScript, .NET MAUI Blazor Hybrid, Next.js, Nuxt, PWA, React, RequireJS, Svelte, Vue, and WebView.
 
 - **`scenarios/`** - Focused scenario samples covering common real-world uses of the Dynamsoft Barcode Reader, including workflow patterns (Cart Builder, Scan and Search, Batch Inventory, etc.), barcode-type-specific scanning (QR Code, DataMatrix, 1D Retail/Industrial, etc.), and data parsing (Driver's License, VIN, GS1-AI).
 
@@ -138,7 +138,7 @@ This zip package ships an **AI coding skill** that gives GitHub Copilot, Claude,
 
 ### How It Works
 
-The skill lives in:
+The skill lives in the `samples` folder:
 
 ```
 .github/skills/dbr-js-sample-creator/   ← GitHub Copilot (auto-discovered)
@@ -146,7 +146,7 @@ The skill lives in:
 .codex/skills/dbr-js-sample-creator/    ← OpenAI Codex (auto-discovered)
 ```
 
-No installation or configuration needed — just open this working directory in your AI-enabled editor.
+No installation or configuration needed — just open the `samples` folder in your AI-enabled editor.
 
 ---
 
