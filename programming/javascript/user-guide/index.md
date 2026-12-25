@@ -497,7 +497,7 @@ await cvRouter.startCapturing("ReadSingleBarcode");
 We can specify a scan region to allow the SDK to process only part of the image, improving processing speed. The code snippet below demonstrates how to do this using the `cameraEnhancer` image source.
 
 ```javascript
-cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance(cameraView);
+let cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance(cameraView);
 // In this example, we set the scan region to cover the central 25% of the image.
 cameraEnhancer.setScanRegion({
   x: 25,
