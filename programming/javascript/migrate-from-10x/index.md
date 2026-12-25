@@ -88,16 +88,20 @@ const result = await Dynamsoft.Utility.ImageProcessor.convertToBinaryLocal(image
 
 #### CodeParserModule.loadSpec() Now Returns a Promise
 
-`CodeParserModule.loadSpec()` previously returned `void`. In v11, it returns `Promise<ErrorInfo>`, allowing you to detect and handle spec loading failures:
+`CodeParserModule.loadSpec()` previously returned `void`. In v11, it returns `Promise<ErrorInfo>`. The promise rejects when a specification file cannot be downloaded. It resolves with a nonzero `errorCode` when the content of the file is not valid. Handle both cases:
 
 ```javascript
 // v10 - no return value
-CodeParserModule.loadSpec("AAMVA_DL_ID");
+Dynamsoft.DCP.CodeParserModule.loadSpec("AAMVA_DL_ID");
 
 // v11 - handle errors
-const errorInfo = await CodeParserModule.loadSpec("AAMVA_DL_ID");
-if (errorInfo.errorCode !== 0) {
-  console.error("Spec load failed:", errorInfo.errorString);
+try {
+  const errorInfo = await Dynamsoft.DCP.CodeParserModule.loadSpec("AAMVA_DL_ID");
+  if (errorInfo.errorCode !== 0) {
+    console.error("Spec load failed:", errorInfo.errorString);
+  }
+} catch (ex) {
+  console.error("Spec load failed:", ex.message);
 }
 ```
 
