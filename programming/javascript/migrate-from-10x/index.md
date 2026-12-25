@@ -41,8 +41,8 @@ Several properties have been renamed or had their default values changed. Please
 
 | Property                                | Old Default | New Default | Notes                                                          |
 | --------------------------------------- | ----------- | ----------- | -------------------------------------------------------------- |
-| `removePoweredByMessage` *(deprecated)* | `false`     | —           | Replaced by `showPoweredByDynamsoft`                           |
-| `showPoweredByDynamsoft`                | `false`     | `true`      | Controls whether the "Powered by Dynamsoft" label is displayed |
+| `removePoweredByMessage` *(removed)*    | `false`     | —           | Replaced by `showPoweredByDynamsoft`                           |
+| `showPoweredByDynamsoft`                | —           | `true`      | Controls whether the "Powered by Dynamsoft" label is displayed |
 | `showCloseButton`                       | `false`     | `true`      | Controls whether the close button is shown in the scannerView  |
 | `showResultView`                        | `false`     | `true`      | Controls whether the result view is shown in `multi_unique` mode |
 
