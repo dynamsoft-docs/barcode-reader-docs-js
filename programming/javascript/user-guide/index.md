@@ -291,6 +291,8 @@ If you import the SDK as an ES module, set one of these two paths before you cal
 
 ## Using the SDK
 
+The following steps use `await`. Put the code inside an `async` function, as the "Hello World" example does, or inside a `<script type="module">` tag.
+
 ### Step 1: Preload the module
 
 The image processing logic is encapsulated within .wasm library files, and these files may require some time for downloading. To enhance the speed, we advise utilizing the following method to preload the libraries.
@@ -355,6 +357,10 @@ cvRouter.setInput(cameraEnhancer);
 
 Once the image processing is complete, the results are sent to all the registered `CapturedResultReceiver` objects. Each `CapturedResultReceiver` object may encompass one or multiple callback functions associated with various result types. This time we use `onDecodedBarcodesReceived`:
 <!--In our particular case, our focus is on identifying barcodes within the images, so it's sufficient to define the callback function `onDecodedBarcodesReceived`:-->
+
+```html
+<textarea id="results" style="width: 100%; min-height: 10vh; font-size: 3vmin; overflow: auto" disabled></textarea>
+```
 
 ```javascript
 const resultsContainer = document.querySelector("#results");

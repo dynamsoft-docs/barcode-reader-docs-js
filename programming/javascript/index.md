@@ -45,6 +45,12 @@ npm install dynamsoft-barcode-reader-bundle@11.6.6000
 
 The **Foundational API** — centered on `CaptureVisionRouter` — is the primary and recommended way to use DBR-JS. 
 
+The examples use `await`. Put the code inside an `async` function or a `<script type="module">` tag.
+
+```html
+<div id="camera-view-container" style="width: 100%; height: 60vh"></div>
+```
+
 ```js
 // A built-in 24-hour trial license is used if no license is configured
 // Create a camera view and connect it to the page
