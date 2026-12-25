@@ -66,7 +66,7 @@ After unzipping, you should see the following structure:
 To explore the full set of available samples, open the `samples/index.html` file in your browser.
 
 >[!NOTE]
-> The included samples load from a CDN by default. To use the local `dist/` folder instead, a web server is required (the browser blocks local file fetches over `file:///`):
+> The included samples load from a CDN by default. To use the local `dist/` folder instead, a web server is required (the browser blocks local file fetches over `file:///`). Serve the whole unzipped package, because `dist/` is next to `samples/` and not inside it:
 > - **Standalone & scenario samples**: Switch to the commented-out `<script>` tag that points to the local `dist/` folder. No other changes are needed — the SDK infers resource paths from the script tag location.
 > - **Framework samples**: These use npm imports and explicitly set `engineResourcePaths` to a CDN URL. Replace that setting with `engineResourcePaths.dbrBundle`, set to the local `dist/` folder.
 
@@ -74,18 +74,18 @@ Here are a couple of easy ways to start a local web server:
 
 - Using Five Server VSCode extension
 
-    If you are using VS Code, simply install the [Five Server extension](https://marketplace.visualstudio.com/items?itemName=yandeu.five-server), open the `samples` folder in the editor, and click "Go Live" in the bottom right corner of the editor. This will serve the sample project at http://127.0.0.1:5500/index.html.
+    If you are using VS Code, simply install the [Five Server extension](https://marketplace.visualstudio.com/items?itemName=yandeu.five-server), open the unzipped package folder in the editor, and click "Go Live" in the bottom right corner of the editor. This will serve the sample project at http://127.0.0.1:5500/samples/index.html.
 
-- Using Node.js and `serve`
+- Using Node.js and `http-server`
 
     If you have Node.js installed:
 
     ```bash
-    cd path/to/samples
-    npx serve . -l 8000
+    cd path/to/unzipped-package
+    npx http-server . -p 8000
     ```
 
-    Once the server is running, open your browser and navigate to `http://localhost:8000`. You'll see the `index.html` page, which links to all sample pages.
+    Once the server is running, open your browser and navigate to `http://localhost:8000/samples/index.html`. You'll see the `index.html` page, which links to all sample pages.
 
 >[!TIP]
 > Don't want to set up a local server? You can view the latest version of our samples hosted on the Dynamsoft server here:
