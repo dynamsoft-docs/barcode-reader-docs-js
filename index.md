@@ -17,7 +17,7 @@ DEVELOPMENT
 * [User Guide]({{ site.js }}user-guide/index.html)
   * [Get Started]({{ site.js }}user-guide/index.html)
   * [Explore Features]({{ site.js }}user-guide/explore-features/index.html)
-* [Samples and Demos]({{ site.js }}samples-demos/index.html)
+* [Samples and Demos](https://demo.dynamsoft.com/Samples/DBR/JS/index.html)
 * [API Reference]({{ site.js_api }}index.html)
 
 <hr>

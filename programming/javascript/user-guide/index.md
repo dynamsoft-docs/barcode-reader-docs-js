@@ -693,5 +693,5 @@ Learn about what are included in each release at [https://www.dynamsoft.com/barc
 Now that you have got the SDK integrated, you can choose to move forward in the following directions
 
 1. Learn how to [Use in Framework](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/use-in-framework.html)
-2. Check out the [Official Samples and Demo](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/samples-demos/index.html)
+2. Check out the [Official Samples and Demo](https://demo.dynamsoft.com/Samples/DBR/JS/index.html)
 3. Learn about the [APIs of the SDK](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/api-reference/index.html)
